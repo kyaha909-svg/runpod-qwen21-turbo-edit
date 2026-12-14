@@ -1,8 +1,9 @@
-"""Create the RunPod Pod template from runpod-template.json.
+"""Create a RunPod Pod template from a template JSON file.
 
 Usage:
   export RUNPOD_API_KEY=...        # RunPod -> Settings -> API Keys
-  python create_template.py        # prints the template id + deploy URL
+  python create_template.py        # runpod-template.json (Qwen GGUF)
+  python create_template.py runpod-template-archforge.json
 
 The API key is read from the environment only — never hard-code it here.
 """
@@ -19,7 +20,8 @@ def main() -> int:
     if not api_key:
         print("ERROR: set RUNPOD_API_KEY in the environment first.", file=sys.stderr)
         return 1
-    with open(os.path.join(HERE, "runpod-template.json")) as f:
+    template_file = sys.argv[1] if len(sys.argv) > 1 else "runpod-template.json"
+    with open(os.path.join(HERE, template_file)) as f:
         body = json.load(f)
     body.pop("_comment", None)
     if "YOUR_DOCKERHUB_USER" in body["imageName"]:

@@ -1,0 +1,97 @@
+{
+ "1": {
+  "class_type": "ArchForgeNode",
+  "inputs": {
+   "input_image": [
+    "3",
+    0
+   ],
+   "checkpoint_name": "realisticFreedomSFW_ophelia.safetensors",
+   "lora_name_1": "None",
+   "lora_strength_1_model": 0.5,
+   "lora_strength_1_clip": 0.5,
+   "lora_name_2": "None",
+   "lora_strength_2_model": 0.5,
+   "lora_strength_2_clip": 0.5,
+   "lora_name_3": "None",
+   "lora_strength_3_model": 0.6,
+   "lora_strength_3_clip": 0.6,
+   "positive_prompt": "Photorealistic architectural photograph of a futuristic city scene, preserve the original composition and camera perspective, detailed building materials, realistic lighting and atmosphere, sharp details, high dynamic range, professional architectural photography",
+   "negative_prompt": "anime, illustration, painting, concept art, 3d render, CGI, game asset, distorted geometry, warped buildings, blurry, low resolution, noisy, text, logos, watermark, signature",
+   "canny_controlnet": "controlnet-canny-sdxl.safetensors",
+   "canny_strength": 0.6,
+   "canny_start": 0.2,
+   "canny_end": 0.8,
+   "depth_controlnet": "diffusers_xl_depth_full.safetensors",
+   "depth_strength": 0.6,
+   "depth_start": 0.2,
+   "depth_end": 0.7,
+   "depth_resolution": 1024,
+   "upscale_model": "4xLocalSRPhoto_PULSE-96x12.safetensors",
+   "sharpen_radius": 3,
+   "sharpen_sigma": 3.0,
+   "sharpen_alpha": 0.1,
+   "canny_enable_threshold": true,
+   "canny_threshold_low": 0.2,
+   "canny_threshold_high": 0.8,
+   "seed": 568887131263256,
+   "steps": 24,
+   "cfg": 1.0,
+   "sampler_name": "euler_ancestral",
+   "scheduler": "simple",
+   "start_at_step": 8,
+   "end_at_step": 20,
+   "enable_perspective_correction": false,
+   "perspective_strength": 0.8,
+   "perspective_auto_crop": true,
+   "depth_midas_a": 6.283185307179586,
+   "depth_midas_bg_threshold": 0.4,
+   "enable_ssao": true,
+   "ssao_resolution": 512,
+   "ssao_strength": 0.4,
+   "ssao_radius": 30.0,
+   "ssao_blur": 5.0,
+   "ssao_specular_threshold": 200,
+   "ssao_enable_specular": true,
+   "ssao_tile_size": 1,
+   "ssao_blend_factor": 0.25,
+   "ssao_blend_mode": "multiply",
+   "enable_lucy": true,
+   "lucy_iterations": 2,
+   "lucy_kernel_size": 3,
+   "enable_final_sharpen": false,
+   "vae_name": "flux2-vae_small.safetensors",
+   "workflow": "MOSS",
+   "lora_name_4": "None",
+   "lora_strength_4_model": 0.5,
+   "lora_strength_4_clip": 0.5,
+   "moss_unet_name": "juggernaut_moss_turbo_v1_int8_convrot.safetensors",
+   "moss_clip_name": "qwen3.5_9b_w4a8_gptq.safetensors",
+   "moss_vae_name": "flux2-vae_small.safetensors",
+   "moss_depth_lora": "moss_image_sft_depth_control_lora.safetensors",
+   "moss_canny_lora": "moss_image_sft_canny_control_lora.safetensors",
+   "keep_artifacts": false,
+   "moss_canny_low": 120,
+   "moss_canny_high": 220,
+   "moss_canny_resolution": 1024,
+   "moss_leftover_noise_handoff": false,
+   "npu upscaler": true
+  }
+ },
+ "2": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "1",
+    0
+   ],
+   "filename_prefix": "archforge-moss"
+  }
+ },
+ "3": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "archforge-test-input.png"
+  }
+ }
+}

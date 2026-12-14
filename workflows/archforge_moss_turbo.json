@@ -1,0 +1,847 @@
+{
+ "id": "archforge-moss-turbo-clean",
+ "revision": 0,
+ "last_node_id": 3,
+ "last_link_id": 2,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "ArchForgeNode",
+   "pos": [
+    420,
+    80
+   ],
+   "size": [
+    420,
+    336
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "input_image",
+     "name": "input_image",
+     "type": "IMAGE",
+     "link": 2
+    },
+    {
+     "localized_name": "checkpoint_name",
+     "name": "checkpoint_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "checkpoint_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_name_1",
+     "name": "lora_name_1",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name_1"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_strength_1_model",
+     "name": "lora_strength_1_model",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lora_strength_1_model"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_strength_1_clip",
+     "name": "lora_strength_1_clip",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lora_strength_1_clip"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_name_2",
+     "name": "lora_name_2",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name_2"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_strength_2_model",
+     "name": "lora_strength_2_model",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lora_strength_2_model"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_strength_2_clip",
+     "name": "lora_strength_2_clip",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lora_strength_2_clip"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_name_3",
+     "name": "lora_name_3",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name_3"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_strength_3_model",
+     "name": "lora_strength_3_model",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lora_strength_3_model"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_strength_3_clip",
+     "name": "lora_strength_3_clip",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lora_strength_3_clip"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "positive_prompt",
+     "name": "positive_prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "positive_prompt"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "negative_prompt",
+     "name": "negative_prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "negative_prompt"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canny_controlnet",
+     "name": "canny_controlnet",
+     "type": "COMBO",
+     "widget": {
+      "name": "canny_controlnet"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canny_strength",
+     "name": "canny_strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "canny_strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canny_start",
+     "name": "canny_start",
+     "type": "FLOAT",
+     "widget": {
+      "name": "canny_start"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canny_end",
+     "name": "canny_end",
+     "type": "FLOAT",
+     "widget": {
+      "name": "canny_end"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "depth_controlnet",
+     "name": "depth_controlnet",
+     "type": "COMBO",
+     "widget": {
+      "name": "depth_controlnet"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "depth_strength",
+     "name": "depth_strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "depth_strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "depth_start",
+     "name": "depth_start",
+     "type": "FLOAT",
+     "widget": {
+      "name": "depth_start"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "depth_end",
+     "name": "depth_end",
+     "type": "FLOAT",
+     "widget": {
+      "name": "depth_end"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "depth_resolution",
+     "name": "depth_resolution",
+     "type": "INT",
+     "widget": {
+      "name": "depth_resolution"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "upscale_model",
+     "name": "upscale_model",
+     "type": "COMBO",
+     "widget": {
+      "name": "upscale_model"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sharpen_radius",
+     "name": "sharpen_radius",
+     "type": "INT",
+     "widget": {
+      "name": "sharpen_radius"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sharpen_sigma",
+     "name": "sharpen_sigma",
+     "type": "FLOAT",
+     "widget": {
+      "name": "sharpen_sigma"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sharpen_alpha",
+     "name": "sharpen_alpha",
+     "type": "FLOAT",
+     "widget": {
+      "name": "sharpen_alpha"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canny_enable_threshold",
+     "name": "canny_enable_threshold",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "canny_enable_threshold"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canny_threshold_low",
+     "name": "canny_threshold_low",
+     "type": "FLOAT",
+     "widget": {
+      "name": "canny_threshold_low"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canny_threshold_high",
+     "name": "canny_threshold_high",
+     "type": "FLOAT",
+     "widget": {
+      "name": "canny_threshold_high"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "seed",
+     "name": "seed",
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "steps",
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cfg",
+     "name": "cfg",
+     "type": "FLOAT",
+     "widget": {
+      "name": "cfg"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sampler_name",
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scheduler",
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "start_at_step",
+     "name": "start_at_step",
+     "type": "INT",
+     "widget": {
+      "name": "start_at_step"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "end_at_step",
+     "name": "end_at_step",
+     "type": "INT",
+     "widget": {
+      "name": "end_at_step"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "enable_perspective_correction",
+     "name": "enable_perspective_correction",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_perspective_correction"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "perspective_strength",
+     "name": "perspective_strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "perspective_strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "perspective_auto_crop",
+     "name": "perspective_auto_crop",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "perspective_auto_crop"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "depth_midas_a",
+     "name": "depth_midas_a",
+     "type": "FLOAT",
+     "widget": {
+      "name": "depth_midas_a"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "depth_midas_bg_threshold",
+     "name": "depth_midas_bg_threshold",
+     "type": "FLOAT",
+     "widget": {
+      "name": "depth_midas_bg_threshold"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "enable_ssao",
+     "name": "enable_ssao",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_ssao"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_resolution",
+     "name": "ssao_resolution",
+     "type": "INT",
+     "widget": {
+      "name": "ssao_resolution"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_strength",
+     "name": "ssao_strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "ssao_strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_radius",
+     "name": "ssao_radius",
+     "type": "FLOAT",
+     "widget": {
+      "name": "ssao_radius"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_blur",
+     "name": "ssao_blur",
+     "type": "FLOAT",
+     "widget": {
+      "name": "ssao_blur"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_specular_threshold",
+     "name": "ssao_specular_threshold",
+     "type": "INT",
+     "widget": {
+      "name": "ssao_specular_threshold"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_enable_specular",
+     "name": "ssao_enable_specular",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "ssao_enable_specular"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_tile_size",
+     "name": "ssao_tile_size",
+     "type": "INT",
+     "widget": {
+      "name": "ssao_tile_size"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_blend_factor",
+     "name": "ssao_blend_factor",
+     "type": "FLOAT",
+     "widget": {
+      "name": "ssao_blend_factor"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ssao_blend_mode",
+     "name": "ssao_blend_mode",
+     "type": "COMBO",
+     "widget": {
+      "name": "ssao_blend_mode"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "enable_lucy",
+     "name": "enable_lucy",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_lucy"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lucy_iterations",
+     "name": "lucy_iterations",
+     "type": "INT",
+     "widget": {
+      "name": "lucy_iterations"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lucy_kernel_size",
+     "name": "lucy_kernel_size",
+     "type": "INT",
+     "widget": {
+      "name": "lucy_kernel_size"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "enable_final_sharpen",
+     "name": "enable_final_sharpen",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_final_sharpen"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "vae_name",
+     "name": "vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "workflow",
+     "name": "workflow",
+     "type": "COMBO",
+     "widget": {
+      "name": "workflow"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_name_4",
+     "name": "lora_name_4",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name_4"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_strength_4_model",
+     "name": "lora_strength_4_model",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lora_strength_4_model"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lora_strength_4_clip",
+     "name": "lora_strength_4_clip",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lora_strength_4_clip"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_unet_name",
+     "name": "moss_unet_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "moss_unet_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_clip_name",
+     "name": "moss_clip_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "moss_clip_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_vae_name",
+     "name": "moss_vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "moss_vae_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_depth_lora",
+     "name": "moss_depth_lora",
+     "type": "COMBO",
+     "widget": {
+      "name": "moss_depth_lora"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_canny_lora",
+     "name": "moss_canny_lora",
+     "type": "COMBO",
+     "widget": {
+      "name": "moss_canny_lora"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "keep_artifacts",
+     "name": "keep_artifacts",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "keep_artifacts"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_canny_low",
+     "name": "moss_canny_low",
+     "type": "INT",
+     "widget": {
+      "name": "moss_canny_low"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_canny_high",
+     "name": "moss_canny_high",
+     "type": "INT",
+     "widget": {
+      "name": "moss_canny_high"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_canny_resolution",
+     "name": "moss_canny_resolution",
+     "type": "INT",
+     "widget": {
+      "name": "moss_canny_resolution"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "moss_leftover_noise_handoff",
+     "name": "moss_leftover_noise_handoff",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "moss_leftover_noise_handoff"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "npu upscaler",
+     "name": "npu upscaler",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "npu upscaler"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "upscaled_image",
+     "name": "upscaled_image",
+     "type": "IMAGE",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ArchForgeNode"
+   },
+   "widgets_values": [
+    "realisticFreedomSFW_ophelia.safetensors",
+    "None",
+    0.5,
+    0.5,
+    "None",
+    0.5,
+    0.5,
+    "None",
+    0.6,
+    0.6,
+    "Photorealistic architectural photograph of a futuristic city scene, preserve the original composition and camera perspective, detailed building materials, realistic lighting and atmosphere, sharp details, high dynamic range, professional architectural photography",
+    "anime, illustration, painting, concept art, 3d render, CGI, game asset, distorted geometry, warped buildings, blurry, low resolution, noisy, text, logos, watermark, signature",
+    "controlnet-canny-sdxl.safetensors",
+    0.6,
+    0.2,
+    0.8,
+    "diffusers_xl_depth_full.safetensors",
+    0.6,
+    0.2,
+    0.7,
+    1024,
+    "4xLocalSRPhoto_PULSE-96x12.safetensors",
+    3,
+    3.0,
+    0.1,
+    true,
+    0.2,
+    0.8,
+    568887131263256,
+    "randomize",
+    24,
+    1.0,
+    "euler_ancestral",
+    "simple",
+    8,
+    20,
+    false,
+    0.8,
+    true,
+    6.283185307179586,
+    0.4,
+    true,
+    512,
+    0.4,
+    30.0,
+    5.0,
+    200,
+    true,
+    1,
+    0.25,
+    "multiply",
+    true,
+    2,
+    3,
+    false,
+    "flux2-vae_small.safetensors",
+    "MOSS",
+    "None",
+    0.5,
+    0.5,
+    "juggernaut_moss_turbo_v1_int8_convrot.safetensors",
+    "qwen3.5_9b_w4a8_gptq.safetensors",
+    "flux2-vae_small.safetensors",
+    "moss_image_sft_depth_control_lora.safetensors",
+    "moss_image_sft_canny_control_lora.safetensors",
+    false,
+    120,
+    220,
+    1024,
+    false,
+    true,
+    ""
+   ]
+  },
+  {
+   "id": 2,
+   "type": "SaveImage",
+   "pos": [
+    920,
+    80
+   ],
+   "size": [
+    320,
+    270
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 1
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "archforge-moss"
+   ]
+  },
+  {
+   "id": 3,
+   "type": "LoadImage",
+   "pos": [
+    40,
+    80
+   ],
+   "size": [
+    320,
+    320
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      2
+     ]
+    },
+    {
+     "localized_name": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "archforge-test-input.png",
+    "image"
+   ]
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   0,
+   2,
+   0,
+   "IMAGE"
+  ],
+  [
+   2,
+   3,
+   0,
+   1,
+   0,
+   "IMAGE"
+  ]
+ ],
+ "groups": [],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.9,
+   "offset": [
+    0,
+    0
+   ]
+  }
+ },
+ "version": 0.4
+}
